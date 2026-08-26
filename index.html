@@ -3,109 +3,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Radeesha Kaushalya Perera | Business Analytics</title>
+
+    <title>Radeesha Kaushalya | Business Analytics & Data</title>
+
+    <meta name="description" content="Radeesha Kaushalya — Business Analytics undergraduate interested in Data Analytics, Data Science, AI and Business Intelligence.">
 
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            scroll-behavior: smooth;
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #f7f7f7;
-            color: #222;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #080808;
+            color: #ffffff;
             line-height: 1.6;
         }
 
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* NAVIGATION */
+
         nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 8%;
-            background: white;
-            position: sticky;
-            top: 0;
+            background: rgba(8, 8, 8, 0.9);
+            backdrop-filter: blur(12px);
             z-index: 1000;
+            border-bottom: 1px solid #222;
         }
 
-        nav h2 {
+        .logo {
             font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #9d7cff;
         }
 
         nav ul {
             display: flex;
             list-style: none;
-            gap: 25px;
+            gap: 30px;
         }
 
-        nav a {
-            text-decoration: none;
-            color: #222;
-            font-weight: 500;
+        nav ul li a {
+            color: #bbb;
+            font-size: 14px;
+            transition: 0.3s;
         }
 
-        nav a:hover {
-            color: #555;
+        nav ul li a:hover {
+            color: #ffffff;
         }
+
+        /* HERO */
 
         .hero {
-            min-height: 85vh;
+            min-height: 100vh;
             display: flex;
             align-items: center;
-            padding: 80px 8%;
-            background: white;
+            padding: 120px 8% 80px;
+            background:
+                radial-gradient(circle at 80% 20%, rgba(120, 80, 255, 0.15), transparent 35%),
+                #080808;
         }
 
         .hero-content {
-            max-width: 750px;
+            max-width: 850px;
         }
 
-        .hero h1 {
-            font-size: 56px;
-            margin-bottom: 15px;
-        }
-
-        .hero h2 {
-            font-size: 28px;
-            font-weight: 500;
-            margin-bottom: 20px;
-        }
-
-        .hero p {
-            font-size: 19px;
-            color: #555;
-            margin-bottom: 30px;
-        }
-
-        .buttons a {
+        .tag {
             display: inline-block;
-            padding: 12px 25px;
-            margin-right: 10px;
-            border: 1px solid #222;
-            text-decoration: none;
-            color: #222;
-            border-radius: 5px;
-        }
-
-        .buttons a:hover {
-            background: #222;
-            color: white;
-        }
-
-        section {
-            padding: 80px 8%;
-        }
-
-        section h2 {
-            font-size: 34px;
+            border: 1px solid #333;
+            padding: 8px 15px;
+            border-radius: 30px;
+            color: #aaa;
+            font-size: 13px;
             margin-bottom: 25px;
         }
 
-        .about {
-            max-width: 850px;
+        .hero h1 {
+            font-size: clamp(45px, 7vw, 85px);
+            line-height: 1.05;
+            margin-bottom: 25px;
+            letter-spacing: -3px;
         }
+
+        .hero h1 span {
+            color: #9d7cff;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #aaa;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 13px 24px;
+            border-radius: 8px;
+            border: 1px solid #333;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            background: #ffffff;
+            color: #000;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            color: #fff;
+        }
+
+        .btn-secondary:hover {
+            background: #151515;
+        }
+
+        /* GENERAL */
+
+        section {
+            padding: 100px 8%;
+            border-top: 1px solid #171717;
+        }
+
+        .section-title {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            color: #777;
+            margin-bottom: 50px;
+        }
+
+        /* ABOUT */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .about-text {
+            color: #aaa;
+            font-size: 16px;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .stat {
+            border: 1px solid #242424;
+            padding: 25px;
+            border-radius: 12px;
+            background: #0d0d0d;
+        }
+
+        .stat h3 {
+            font-size: 30px;
+            color: #9d7cff;
+        }
+
+        .stat p {
+            color: #777;
+            font-size: 13px;
+        }
+
+        /* SKILLS */
 
         .skills {
             display: flex;
@@ -114,59 +211,165 @@
         }
 
         .skill {
-            background: white;
-            padding: 12px 20px;
-            border-radius: 5px;
-            border: 1px solid #ddd;
+            padding: 12px 18px;
+            border: 1px solid #292929;
+            border-radius: 30px;
+            color: #bbb;
+            background: #0d0d0d;
+            transition: 0.3s;
         }
+
+        .skill:hover {
+            border-color: #9d7cff;
+            color: #fff;
+            transform: translateY(-3px);
+        }
+
+        /* PROJECTS */
 
         .projects {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
         }
 
         .project {
-            background: white;
-            padding: 25px;
-            border-radius: 8px;
-            border: 1px solid #ddd;
+            border: 1px solid #242424;
+            border-radius: 14px;
+            padding: 30px;
+            background: #0d0d0d;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-7px);
+            border-color: #444;
+        }
+
+        .project-number {
+            color: #9d7cff;
+            font-size: 13px;
+            margin-bottom: 20px;
         }
 
         .project h3 {
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
 
         .project p {
-            color: #555;
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 20px;
         }
+
+        .project a {
+            color: #ffffff;
+            font-size: 13px;
+        }
+
+        /* EDUCATION */
+
+        .timeline {
+            border-left: 1px solid #333;
+            padding-left: 30px;
+        }
+
+        .timeline-item {
+            margin-bottom: 35px;
+        }
+
+        .timeline-item h3 {
+            margin-bottom: 5px;
+        }
+
+        .timeline-item span {
+            color: #9d7cff;
+            font-size: 13px;
+        }
+
+        .timeline-item p {
+            color: #777;
+            margin-top: 8px;
+        }
+
+        /* CONTACT */
 
         .contact {
-            background: white;
+            text-align: center;
+            padding-bottom: 120px;
         }
 
-        .contact a {
-            color: #222;
+        .contact h2 {
+            font-size: clamp(40px, 6vw, 70px);
+            margin-bottom: 20px;
         }
+
+        .contact p {
+            color: #777;
+            max-width: 550px;
+            margin: 0 auto 30px;
+        }
+
+        .socials {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .socials a {
+            border: 1px solid #333;
+            padding: 12px 20px;
+            border-radius: 8px;
+            color: #aaa;
+            transition: 0.3s;
+        }
+
+        .socials a:hover {
+            color: #fff;
+            border-color: #9d7cff;
+        }
+
+        /* FOOTER */
 
         footer {
             text-align: center;
-            padding: 25px;
-            background: #222;
-            color: white;
+            padding: 30px;
+            border-top: 1px solid #171717;
+            color: #555;
+            font-size: 13px;
         }
 
-        @media (max-width: 700px) {
-            .hero h1 {
-                font-size: 40px;
-            }
+        /* MOBILE */
 
-            .hero h2 {
-                font-size: 22px;
+        @media (max-width: 800px) {
+
+            nav {
+                padding: 18px 5%;
             }
 
             nav ul {
                 display: none;
+            }
+
+            .hero {
+                padding: 120px 6% 70px;
+            }
+
+            section {
+                padding: 75px 6%;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                letter-spacing: -2px;
             }
         }
     </style>
@@ -174,38 +377,53 @@
 
 <body>
 
+    <!-- NAVIGATION -->
+
     <nav>
-        <h2>Radeesha</h2>
+        <div class="logo">Radeesha<span>.</span></div>
 
         <ul>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
-            <li><a href="#research">Research</a></li>
+            <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 
 
+    <!-- HERO -->
+
     <section class="hero">
 
         <div class="hero-content">
 
-            <h1>Radeesha Kaushalya Perera</h1>
+            <div class="tag">
+                Business Analytics • Data • AI
+            </div>
 
-            <h2>Business Analytics Undergraduate | Data & Business Analytics Enthusiast</h2>
+            <h1>
+                Hi, I'm <span>Radeesha.</span>
+                <br>
+                I turn data into decisions.
+            </h1>
 
             <p>
-                Turning data into meaningful insights and business decisions.
+                Business Analytics undergraduate with an interest in
+                Data Analytics, Business Intelligence, Data Science and
+                Artificial Intelligence.
             </p>
 
             <div class="buttons">
-                <a href="#projects">View My Projects</a>
 
-                <a href="https://www.linkedin.com/in/radeesha-kaushalya-perera-08784b22a/"
-                   target="_blank">
+                <a href="#projects" class="btn btn-primary">
+                    View My Work
+                </a>
+
+                <a href="#contact" class="btn btn-secondary">
                     Let's Connect
                 </a>
+
             </div>
 
         </div>
@@ -213,89 +431,214 @@
     </section>
 
 
+    <!-- ABOUT -->
+
     <section id="about">
 
-        <h2>About Me</h2>
+        <h2 class="section-title">About Me</h2>
 
-        <div class="about">
+        <p class="section-subtitle">
+            A little about my journey.
+        </p>
 
-            <p>
-                I am a Business Analytics undergraduate with an interest in
-                data analytics, business intelligence, research and
-                data-driven decision-making.
-            </p>
+        <div class="about-grid">
 
-            <br>
+            <div class="about-text">
 
-            <p>
-                I enjoy transforming data into meaningful insights and
-                exploring how analytics can help organizations make
-                better business decisions.
-            </p>
+                <p>
+                    I'm a Business Analytics undergraduate interested in
+                    solving real-world business problems through data,
+                    technology and analytical thinking.
+                </p>
+
+                <p>
+                    My interests include data analytics, business
+                    intelligence, machine learning, artificial intelligence
+                    and data-driven decision making.
+                </p>
+
+                <p>
+                    I'm continuously developing my technical and analytical
+                    skills while building projects that connect business
+                    knowledge with technology.
+                </p>
+
+            </div>
+
+            <div class="stats">
+
+                <div class="stat">
+                    <h3>01</h3>
+                    <p>Business Analytics</p>
+                </div>
+
+                <div class="stat">
+                    <h3>02</h3>
+                    <p>Data Analytics</p>
+                </div>
+
+                <div class="stat">
+                    <h3>03</h3>
+                    <p>Business Intelligence</p>
+                </div>
+
+                <div class="stat">
+                    <h3>04</h3>
+                    <p>Data Science & AI</p>
+                </div>
+
+            </div>
 
         </div>
 
     </section>
 
+
+    <!-- SKILLS -->
 
     <section id="skills">
 
-        <h2>Skills</h2>
+        <h2 class="section-title">Skills</h2>
+
+        <p class="section-subtitle">
+            Technologies and areas I'm developing.
+        </p>
 
         <div class="skills">
 
-            <div class="skill">Microsoft Excel</div>
+            <div class="skill">Business Analytics</div>
+            <div class="skill">Data Analytics</div>
             <div class="skill">Power BI</div>
             <div class="skill">Tableau</div>
+            <div class="skill">Excel</div>
             <div class="skill">SPSS</div>
-            <div class="skill">Business Analytics</div>
+            <div class="skill">Python</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Machine Learning</div>
+            <div class="skill">Artificial Intelligence</div>
             <div class="skill">Data Visualization</div>
-            <div class="skill">Data Analysis</div>
-            <div class="skill">Business Research</div>
+            <div class="skill">Business Intelligence</div>
 
         </div>
 
     </section>
 
 
+    <!-- PROJECTS -->
+
     <section id="projects">
 
-        <h2>Featured Projects</h2>
+        <h2 class="section-title">Selected Projects</h2>
+
+        <p class="section-subtitle">
+            Projects that demonstrate my analytical and technical interests.
+        </p>
 
         <div class="projects">
 
             <div class="project">
 
-                <h3>Automotive Sales Analysis</h3>
+                <div class="project-number">01 — DATA ANALYTICS</div>
+
+                <h3>Business Analytics Dashboard</h3>
 
                 <p>
-                    A business analytics project exploring automotive
-                    sales performance, trends and key business insights.
+                    An interactive dashboard designed to transform
+                    business data into useful insights and support
+                    data-driven decision making.
                 </p>
+
+                <a href="#">
+                    View Project →
+                </a>
 
             </div>
 
 
             <div class="project">
 
-                <h3>Customer Analytics</h3>
+                <div class="project-number">02 — RESEARCH</div>
+
+                <h3>Business Research Project</h3>
 
                 <p>
-                    Analysis of customer data to identify patterns,
-                    trends and opportunities for improving customer
-                    engagement.
+                    Quantitative research exploring relationships between
+                    social factors, digital capabilities and participation
+                    in the modern gig economy.
                 </p>
+
+                <a href="#">
+                    View Project →
+                </a>
 
             </div>
 
 
             <div class="project">
 
-                <h3>Business Performance Dashboard</h3>
+                <div class="project-number">03 — AI / BUSINESS</div>
+
+                <h3>AI Customer Experience</h3>
 
                 <p>
-                    An interactive dashboard designed to visualize
-                    business KPIs and support data-driven decision-making.
+                    A business concept exploring AI-powered customer
+                    interaction, personalization, loyalty and customer
+                    retention.
+                </p>
+
+                <a href="#">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <p class="section-subtitle">
+            My academic background.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <span>UNDERGRADUATE</span>
+
+                <h3>
+                    Bachelor of Business Administration —
+                    Business Analytics
+                </h3>
+
+                <p>
+                    Developing knowledge in business analytics,
+                    data analysis, information systems, research
+                    methodology and business decision making.
+                </p>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+                <span>CONTINUOUS LEARNING</span>
+
+                <h3>
+                    Data Science & Technology
+                </h3>
+
+                <p>
+                    Expanding my skills in data science, machine learning,
+                    artificial intelligence, data engineering and
+                    business intelligence.
                 </p>
 
             </div>
@@ -305,44 +648,45 @@
     </section>
 
 
-    <section id="research">
-
-        <h2>Research</h2>
-
-        <p>
-            My academic research interests include business analytics,
-            digital literacy, cultural and social factors, and participation
-            in the gig economy.
-        </p>
-
-    </section>
-
+    <!-- CONTACT -->
 
     <section id="contact" class="contact">
 
-        <h2>Let's Connect</h2>
+        <h2>Let's build something.</h2>
 
         <p>
-            Email:
+            I'm open to connecting with people, opportunities and
+            projects related to analytics, technology and business.
+        </p>
+
+        <div class="socials">
+
             <a href="mailto:radeeshakaushalya@gmail.com">
-                radeeshakaushalya@gmail.com
+                Email
             </a>
-        </p>
 
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/radeesha-kaushalya-perera-08784b22a/"
-               target="_blank">
-                LinkedIn Profile
+            <a href="https://www.linkedin.com/in/radeesha-kaushalya-perera-08784b22a/" target="_blank">
+                LinkedIn
             </a>
-        </p>
+
+            <a href="https://github.com/" target="_blank">
+                GitHub
+            </a>
+
+            <a href="https://www.fiverr.com/kaushalya_98/buying?source=avatar" target="_blank">
+                Fiverr
+            </a>
+
+        </div>
 
     </section>
 
 
+    <!-- FOOTER -->
+
     <footer>
 
-        <p>© 2026 Radeesha Kaushalya Perera</p>
+        © 2026 Radeesha Kaushalya. Built with curiosity & data.
 
     </footer>
 
